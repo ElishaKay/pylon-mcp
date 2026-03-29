@@ -35,6 +35,10 @@ npx @pylonapi/mcp
 | `url_shortener` | Shorten URLs with click tracking, custom slugs | $0.002 |
 | `data_formatter` | Convert between JSON, CSV, XML, YAML | $0.002 |
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/pylonapi-pylon-mcp).
+
 ## Setup
 
 ### Claude Desktop / Cursor
